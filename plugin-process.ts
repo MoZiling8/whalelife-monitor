@@ -22,7 +22,7 @@ export function pluginRuntimeOptions(input: PluginRuntimeOptions = {}) {
 export class PluginProcess {
   private child: ChildProcess;
   private peer: PluginRPC;
-  private lastPulse = performance.now();
+  private lastPulse: number | undefined;
   private closing?: Promise<void>;
   private dead = false;
   private faulted = false;
@@ -35,7 +35,10 @@ export class PluginProcess {
   constructor(id: string, ctx: any, options: PluginRuntimeOptions, onFault: (error: Error) => void) {
     this.id = id; this.options = pluginRuntimeOptions(options); this.onFault = onFault;
     this.child = fork(fileURLToPath(new URL("./plugin-process-relay.ts", import.meta.url)), [], {
-      execPath: process.execPath, execArgv: [], windowsHide: true, serialization: "advanced", stdio: ["ignore", "pipe", "pipe", "ipc"],
+      // Each relay has a separate V8 platform. Avoid scaling every background
+      // pool to the full machine. Leave explicit operator settings and libuv alone.
+      execPath: process.execPath,
+      execArgv: /--v8[-_]pool[-_]size\b/.test(process.env.NODE_OPTIONS ?? "") ? [] : ["--v8-pool-size=1"], windowsHide: true, serialization: "advanced", stdio: ["ignore", "pipe", "pipe", "ipc"],
       env: { ...process.env, WHALE_PLUGIN_HEAP_MB: String(this.options.maxOldGenerationSizeMb), WHALE_PLUGIN_CALL_TIMEOUT_MS: String(this.options.callTimeoutMs) },
     });
     this.peer = new PluginRPC({ side: "host", timeout: this.options.callTimeoutMs, onFault: (error) => this.fault(error),
@@ -44,7 +47,7 @@ export class PluginProcess {
     this.ready = new Promise((resolve, reject) => { prepared = resolve; failed = reject; }); void this.ready.catch(() => {});
     this.child.on("message", (message: any) => {
       if (message.type === "ready") { this.lastPulse = performance.now(); prepared(); }
-      else if (message.type === "pulse") this.lastPulse = performance.now();
+      else if (message.type === "pulse" && this.lastPulse !== undefined) this.lastPulse = performance.now();
       else if (message.type === "fatal") this.fault(Error(message.error));
       else { try { this.peer.receive(message); } catch (error: any) { this.fault(error); } }
     });
@@ -61,7 +64,8 @@ export class PluginProcess {
       const now = performance.now();
       const late = Math.max(0, now - previous - interval);
       previous = now;
-      if (this.closing || this.faulted) return;
+      // Until ready there is no heartbeat contract. start() bounds bootstrap.
+      if (this.closing || this.faulted || this.lastPulse === undefined) return;
       if (now - this.lastPulse <= timeout) {
         if (suspect >= 0) ctx.logger.warn("插件心跳复核恢复", { plugin: id, hostLagMs: Math.round(lag) });
         suspect = -1;
@@ -69,7 +73,11 @@ export class PluginProcess {
       }
       if (suspect < 0) { suspect = now; lag = late; return; }
       lag = Math.max(lag, late);
-      if (now - suspect < Math.min(1000, timeout / 4)) return;
+      const review = Math.min(1000, timeout / 4);
+      // A late timer is not evidence that the worker had a chance to respond.
+      // Give queued IPC extra poll turns after host stalls, with a fixed cap.
+      const grace = Math.min(timeout, 2000, lag);
+      if (now - suspect < review + grace) return;
       ctx.logger.warn("插件心跳复核超时", { plugin: id, hostLagMs: Math.round(lag), silenceMs: Math.round(now - this.lastPulse) });
       this.fault(Error("插件执行无响应，已切割"));
     }, interval);
@@ -97,9 +105,10 @@ export class PluginProcess {
     void this.close(true);
   }
   async start(directory: string) {
+    let initializing = false;
     let timer: NodeJS.Timeout | undefined;
-    const deadline = new Promise<never>((_, reject) => { timer = setTimeout(() => { const error = Error("插件初始化超时，已切割"); this.fault(error); reject(error); }, this.options.startupTimeoutMs); });
-    try { await Promise.race([(async () => { await this.ready; await this.peer.call("entry", "start", [this.peer.expose(this.peerObject()), directory]); })(), deadline]); }
+    const deadline = new Promise<never>((_, reject) => { timer = setTimeout(() => { const error = Error(initializing ? "插件初始化超时，已切割" : "插件进程就绪超时，已切割"); this.fault(error); reject(error); }, this.options.startupTimeoutMs); });
+    try { await Promise.race([(async () => { await this.ready; initializing = true; await this.peer.call("entry", "start", [this.peer.expose(this.peerObject()), directory]); })(), deadline]); }
     finally { clearTimeout(timer); }
   }
   private peerObject() {

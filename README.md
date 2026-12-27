@@ -1,5 +1,13 @@
 # WhaleLife 启停与状态监控
 
+## 2026.12.27.12 插件进程启动与心跳复核
+
+[守护包](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-monitor.zip) · [八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)
+
+启动期间由初始化期限保护，收到就绪信号后再监控运行心跳。主进程计时器明显延迟时增加有限的心跳复核时间，最多增加 2 秒，不改变工具调用截止时间，不重放操作。独立包和合集保留已知的定制守护脚本，其他未知版本仍中止。每个插件中继进程默认使用一个 V8 后台线程，保留 NODE_OPTIONS 中显式指定的池大小，不更改系统环境或其他应用。持续过载仍可能超时。
+
+安装后重启鲸鱼生效。附带的 plugin-scheduling.test.ts 可复制到源项目 tests 目录，用 node --test tests/plugin-scheduling.test.ts 在临时目录验证延迟就绪、主进程停顿、工作线程卡死和启动超时。仅供测试，不由安装器自动运行。
+
 ## 2026.12.27.11 八模块合集更新
 
 [下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。

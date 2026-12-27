@@ -1,6 +1,6 @@
 {
   "module": "whalelife-monitor",
-  "version": "2026.12.26.8",
+  "version": "2026.12.27.12",
   "files": [
     {
       "source": "install-watch-task.ps1",
@@ -124,7 +124,10 @@
         "d218381afe3b93328b18f01d02e91b46e702a591dbe84a4b415070aea75ed363",
         "e4565dc60cd118f1b0a8aebee4d429992b805e8e80220c6ee8d848a286ce6146"
       ],
-      "create": true
+      "create": true,
+      "preserve": [
+        "31234bd8943260f528a73da8639b8f3f34102991156ebac38cdfa136c793e409"
+      ]
     },
     {
       "source": "停止WhaleLife.bat",
@@ -193,7 +196,10 @@
         "dbc990ee6577d3eac46b4b4d4f20fbdbbcae9ec6eb14c123bed838e520b82e6f"
       ],
       "create": true,
-      "sha256": "90471f161ae26bb5f0f34ce3d26aa5cd2f59e587c929bd4a21b0a6712938a4d8"
+      "sha256": "90471f161ae26bb5f0f34ce3d26aa5cd2f59e587c929bd4a21b0a6712938a4d8",
+      "preserve": [
+        "95ecbdb57f0ae3462e5f4f8b286b384f54673dbff255c3195dc3d80a7a9ac86b"
+      ]
     },
     {
       "source": "卸载鲸鱼守护.bat",
@@ -208,11 +214,12 @@
       "source": "plugin-process.ts",
       "path": "core/plugin-process.ts",
       "accept": [
+        "0013fc70b0e81d23bf8520f8c4d43ec1b4fc175de92f18edfb1ca8d7d46cf86a",
         "686af457c79413b0b4c6e19577f0285b7d011bc84699057c259ae56d3cf4d221",
         "ecb8b4ee194f8409ce85482462f5ff536b59d5152f09e8a87af64b7dfcbd3aa2"
       ],
       "create": false,
-      "sha256": "686af457c79413b0b4c6e19577f0285b7d011bc84699057c259ae56d3cf4d221"
+      "sha256": "0013fc70b0e81d23bf8520f8c4d43ec1b4fc175de92f18edfb1ca8d7d46cf86a"
     },
     {
       "source": "runtime.ts",
@@ -248,7 +255,10 @@
         "6c75614bbdfc6d1d13d0201911c432574c400c5ce7d56075b3d59f975035be52"
       ],
       "create": true,
-      "sha256": "e18976dfecdb9b50fd20429e829f8e1b7b3aa7eb3fd8b15ba7ecd82baef5c979"
+      "sha256": "e18976dfecdb9b50fd20429e829f8e1b7b3aa7eb3fd8b15ba7ecd82baef5c979",
+      "preserve": [
+        "3a1c2933f1e5996039136c0833b9604e558acfbd48ab4b477886e376fc60b7e9"
+      ]
     }
   ]
 }

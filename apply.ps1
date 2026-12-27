@@ -28,6 +28,7 @@ function Resolve-Child($base,$name){
 $m=Read-JsonFile (Join-Path $PSScriptRoot 'manifest.json')
 if(!$m.files.Count){throw 'Missing module entries'}
 $todo=@()
+$kept=0
 if($Restore){
  $record=Read-JsonFile (Resolve-Child $Restore 'restore.json')
  if($record.module -ne $m.module){throw 'Wrong module backup'}
@@ -39,6 +40,7 @@ foreach($e in $m.files){
  if($path.StartsWith('comfy/')){$dst=Resolve-Child $ComfyRoot $path.Substring(6)}
  else{$dst=Resolve-Child $Root $path}
  $old=Digest $dst
+ if(!$Restore -and $e.preserve -contains $old){$kept++;Write-Output "Preserved customized file: $path";continue}
  $wanted=$e.sha256
  if($VerifyOnly){
    if($old -ne $wanted){throw "Verification failed: $path"}
@@ -59,7 +61,7 @@ foreach($e in $m.files){
  }
  $todo+=@{path=$path;src=$src;dst=$dst;old=$old;wanted=$wanted}
 }
-if($VerifyOnly){Write-Output "Verified $($m.files.Count) files";return}
+if($VerifyOnly){Write-Output "Verified $($m.files.Count - $kept) files, preserved $kept";return}
 Write-Output "Pending changes: $($todo.Count)"
 if(!$todo.Count -or $DryRun){return}
 $backup=Resolve-Child $Root ('backups/module-'+[guid]::NewGuid().ToString('N'))
