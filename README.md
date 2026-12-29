@@ -1,5 +1,9 @@
 # WhaleLife 启停与状态监控
 
+## 2026.12.29.2 QQ 私聊合并转发
+
+[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步私聊合并转发与截图读取，独立守护包未改动。
+
 ## 2026.12.29.1 QQ 图库配文发送
 
 [下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步图库配文与私聊发送核验，独立守护包未改动。
