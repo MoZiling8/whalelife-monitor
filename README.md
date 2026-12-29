@@ -1,5 +1,9 @@
 # WhaleLife 启停与状态监控
 
+## 2026.12.30.2 QQ 更新
+
+[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊按当前提问读取转发。明确只看最外层时不展开子卡片，只读文字时保留图片位置但不识图。仅指定单张图片时按展开顺序计数（重复图片占位置），仅指定单条消息时按最外层序号定位。前面有缺失导致无法确定序号时不猜图。未指定范围、混合或不明确的问题沿用原有读取方式和限制。仅影响插件处理，QQ 协议端仍可能预取内层数据。
+
 ## 2026.12.30.1 QQ 更新
 
 [下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步私聊嵌套转发、图片去重和 QQ 会话恢复检查，独立守护包未改动。
