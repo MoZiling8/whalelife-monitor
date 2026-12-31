@@ -2,91 +2,91 @@
 
 ## 2026.12.30.2 QQ 更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊按当前提问读取转发。明确只看最外层时不展开子卡片，只读文字时保留图片位置但不识图。仅指定单张图片时按展开顺序计数（重复图片占位置），仅指定单条消息时按最外层序号定位。前面有缺失导致无法确定序号时不猜图。未指定范围、混合或不明确的问题沿用原有读取方式和限制。仅影响插件处理，QQ 协议端仍可能预取内层数据。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊按当前提问读取转发。明确只看最外层时不展开子卡片，只读文字时保留图片位置但不识图。仅指定单张图片时按展开顺序计数（重复图片占位置），仅指定单条消息时按最外层序号定位。前面有缺失导致无法确定序号时不猜图。未指定范围、混合或不明确的问题沿用原有读取方式和限制。仅影响插件处理，QQ 协议端仍可能预取内层数据。
 
 ## 2026.12.30.1 QQ 更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步私聊嵌套转发、图片去重和 QQ 会话恢复检查，独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步私聊嵌套转发、图片去重和 QQ 会话恢复检查，独立守护包未改动。
 
 ## 2026.12.29.2 QQ 私聊合并转发
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步私聊合并转发与截图读取，独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步私聊合并转发与截图读取，独立守护包未改动。
 
 ## 2026.12.29.1 QQ 图库配文发送
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步图库配文与私聊发送核验，独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。合集同步图库配文与私聊发送核验，独立守护包未改动。
 
 ## 2026.12.28.17 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.16 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.15 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.14 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.13 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.12 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.11 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.10 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.9 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.8 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.7 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.6 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.5 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.4 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.3 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.2 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.28.1 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.27.12 插件进程启动与心跳复核
 
-[守护包](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-monitor.zip) · [八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)
+[守护包](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-monitor.zip) · [八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)
 
 启动期间由初始化期限保护，收到就绪信号后再监控运行心跳。主进程计时器明显延迟时增加有限的心跳复核时间，最多增加 2 秒，不改变工具调用截止时间，不重放操作。独立包和合集保留已知的定制守护脚本，其他未知版本仍中止。每个插件中继进程默认使用一个 V8 后台线程，保留 NODE_OPTIONS 中显式指定的池大小，不更改系统环境或其他应用。持续过载仍可能超时。
 
@@ -94,47 +94,47 @@
 
 ## 2026.12.27.11 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.27.10 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护包未改动。
 
 ## 2026.12.27.9 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。新增可选的 Edge 晓晓优先和本机 Breeze 接管。独立守护包不变。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。新增可选的 Edge 晓晓优先和本机 Breeze 接管。独立守护包不变。
 
 ## 2026.12.27.8 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊支持指定语音直发并核对送达回执，独立守护包不变。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊支持指定语音直发并核对送达回执，独立守护包不变。
 
 ## 2026.12.27.7 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。优化 Breeze 按需启动和 QQ 自查状态。独立守护包不变。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。优化 Breeze 按需启动和 QQ 自查状态。独立守护包不变。
 
 ## 2026.12.27.6 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 自查先核对守护和插件日志，区分空闲关闭、未启用和失败记录。独立守护包保持 2026.12.26.8。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 自查先核对守护和插件日志，区分空闲关闭、未启用和失败记录。独立守护包保持 2026.12.26.8。
 
 ## 2026.12.27.5 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。加入 QQ 私聊任务承诺检查和只读自查。独立守护包保持 2026.12.26.8。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。加入 QQ 私聊任务承诺检查和只读自查。独立守护包保持 2026.12.26.8。
 
 ## 2026.12.27.4 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。画室支持智能负面词、全开、全关及沿用工作流预设。独立守护包保持 2026.12.26.8。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。画室支持智能负面词、全开、全关及沿用工作流预设。独立守护包保持 2026.12.26.8。
 
 ## 2026.12.27.3 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。画室增加按需补词、动态表情制作与当前 QQ 私聊回复。独立守护包保持 2026.12.26.8。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。画室增加按需补词、动态表情制作与当前 QQ 私聊回复。独立守护包保持 2026.12.26.8。
 
 ## 2026.12.27.2 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。图库批处理保留已有描述，按内容找图可同时搜索图片和表情。独立守护包仍为 2026.12.26.8。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。图库批处理保留已有描述，按内容找图可同时搜索图片和表情。独立守护包仍为 2026.12.26.8。
 
 ## 2026.12.27.1 八模块合集更新
 
-[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。本次更新图库原图查看、临时图片复查和 QQ 收图提示。独立守护包保持 2026.12.26.8。
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。本次更新图库原图查看、临时图片复查和 QQ 收图提示。独立守护包保持 2026.12.26.8。
 
 ## 2026.12.26.8 Ollama 服务交接与恢复
 
@@ -154,7 +154,7 @@
 
 ## 2026.12.26.5 Ollama 服务共用与识图修复
 
-[八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip) 同步更新 QQ 静态图与 GIF 识别、图库临时引用和本地模型冷启动等待。
+[八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip) 同步更新 QQ 静态图与 GIF 识别、图库临时引用和本地模型冷启动等待。
 
 桌面端已开启网络共享时，Ollama 可能同时监听全部地址和单独的 127.0.0.1。启用保活后，守护会核对同一登录会话的桌面父进程、服务程序路径和签名、两个接口的版本与全部模型摘要。确认自己的服务进程号、创建时间、推理锁、连接及模型空闲情况后，只释放自己启动的重复服务，再从 127.0.0.1 复查可用性。
 
@@ -164,7 +164,7 @@
 
 ## 2026.12.26.4 云端识图与本地接管
 
-更新了 [八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip) 的视听理解、图库和 QQ 辅助识图。可在硅基流动 Qwen3.5-4B 遇到临时错误时由本机 Ollama 接手一次。配置方法见合集 README。单独的守护脚本与安装清单保持原版。
+更新了 [八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip) 的视听理解、图库和 QQ 辅助识图。可在硅基流动 Qwen3.5-4B 遇到临时错误时由本机 Ollama 接手一次。配置方法见合集 README。单独的守护脚本与安装清单保持原版。
 
 ## 2026.12.26.3 识图与媒体维护
 
