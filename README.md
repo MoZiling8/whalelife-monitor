@@ -1,5 +1,11 @@
 # WhaleLife 启停与状态监控
 
+## 2027.1.1.3 莉莉三级语音
+
+启用本机 Breeze 配置和 Edge 优先，并另备本地运行资源后，默认先用 Edge 晓晓。短句最多等待 6 秒，合成失败按需启动 ZipVoice，内存不足、CPU 持续繁忙、并发占用或推理失败时尝试绿豆。每次新请求重新尝试 Edge。ZipVoice 出错后退避 30 秒，空闲 90 秒退出。指定本地或指定 Breeze 音色仍走原本地路径。发送失败不换引擎重发。自查区分进程、文件状态与试播结果。
+
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。语音包配套更新核心包后重启鲸鱼。未安装本地资源时继续使用原备用路径。
+
 ## 2027.1.1.2 QQ 更新
 
 [下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊明确要求看两条 B 站视频时，可用两条标准链接或同一私聊近期双条搜索结果中的名称定位。逐条读取并区分字幕、采样画面与听感。紧接着的简短对比请求只依据两份摘要，证据不足则说明限制。安装后重启鲸鱼。
