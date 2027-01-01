@@ -1,5 +1,9 @@
 # WhaleLife 启停与状态监控
 
+## 2027.1.1.6 视频理解
+
+八模块合集同步简化的视频选帧及解读规则。[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护程序不变。
+
 ## 2027.1.1.5 视频理解
 
 八模块合集同步视频动态取帧与动作描述改进。[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护程序不变。
