@@ -1,5 +1,9 @@
 # WhaleLife 启停与状态监控
 
+## 2027.1.2.2 私聊视频深度分析
+
+在指定 QQ 私聊可选启用智能判断。只发链接时按站内标题、分 P 时长和已有字幕中的对话转折筛选剧情类视频，带问题时优先识别情绪、动机、剧情或连续动作。只处理单条规范链接，复杂多任务沿用原流程。保留「深度分析 链接」手动入口。Helium 结果通过校验后中止多余的常规识别，失败时继续用常规结果。请同时更新 core-image-routing 与 bilibili-share-card 并重启。 [下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。 本次独立守护程序没有改动。
+
 ## 2027.1.2.1 私聊视频深度分析
 
 仅在指定 QQ 私聊明确输入「深度分析 https://www.bilibili.com/video/BV…」时尝试 Google Helium Low，普通链接沿用常规处理。剧情视频分段抽听，证据不足时缩短回复，避免分行刷屏。需要同时更新 core-image-routing 与 bilibili-share-card 并重启。 [下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。 本次独立守护程序没有改动。
