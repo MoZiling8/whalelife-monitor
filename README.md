@@ -1,5 +1,9 @@
 # WhaleLife 启停与状态监控
 
+## 2027.1.2.1 私聊视频深度分析
+
+仅在指定 QQ 私聊明确输入「深度分析 https://www.bilibili.com/video/BV…」时尝试 Google Helium Low，普通链接沿用常规处理。剧情视频分段抽听，证据不足时缩短回复，避免分行刷屏。需要同时更新 core-image-routing 与 bilibili-share-card 并重启。 [下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。 本次独立守护程序没有改动。
+
 ## 2027.1.1.6 视频理解
 
 八模块合集同步简化的视频选帧及解读规则。[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。独立守护程序不变。
