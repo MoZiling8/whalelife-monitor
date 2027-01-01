@@ -1,5 +1,9 @@
 # WhaleLife 启停与状态监控
 
+## 2027.1.1.2 QQ 更新
+
+[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊明确要求看两条 B 站视频时，可用两条标准链接或同一私聊近期双条搜索结果中的名称定位。逐条读取并区分字幕、采样画面与听感。紧接着的简短对比请求只依据两份摘要，证据不足则说明限制。安装后重启鲸鱼。
+
 ## 2027.1.1.1 QQ 更新
 
 [下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。QQ 私聊按本轮匹配的工具回执核验任务，区分空结果、失败、等待和确认。只允许一次纠正，已有回执时仅整理结果。明确的 B 站关键词检索走已注册的只读站内搜索，标题匹配时直接列出视频和出处，不代表已观看。未识别的请求不自动代为执行。聊天、提醒、发送和语音沿用各自权限与交付校验。安装后重启鲸鱼。
